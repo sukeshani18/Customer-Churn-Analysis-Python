@@ -1,5 +1,5 @@
 # Customer Churn Analysis Using Python
-
+![Dashboard](dashboard.png "Customer Churn Analysis Dashboard")
 ## Project Overview
 
 Customer churn is one of the most important business metrics for subscription-based companies. This project analyzes customer behavior to identify the factors that contribute to churn and provides data-driven recommendations to improve customer retention.
